@@ -1,6 +1,6 @@
 {
   "name": "@dotrino/compat",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Qué versión eres y si podemos trabajar: el contrato de compatibilidad del ecosistema Dotrino.",
   "license": "MIT",
   "type": "module",
@@ -15,7 +15,8 @@
     "README.md"
   ],
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "type-check": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
@@ -25,5 +26,9 @@
     "dotrino",
     "compatibility",
     "versioning"
-  ]
+  ],
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "typescript": "5.9.3"
+  }
 }
